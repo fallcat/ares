@@ -15,4 +15,4 @@ pip install -r requirements.txt
 ```
 
 # Demo notebook
-Check out this [demo notebook](ares/notebooks/exp_stability_cert_binary_synthchain3_no_repeat_10_2_no_cot_prompt1_entailment_prompt_p0.95.ipynb) for ClaimTrees length 10 using ARES with prior probability 0.95.
+Check out this [demo notebook](https://github.com/fallcat/ares/blob/main/notebooks/ares_demo_claimtrees.ipynb) for ClaimTrees length 10 using ARES with prior probability 0.95.
